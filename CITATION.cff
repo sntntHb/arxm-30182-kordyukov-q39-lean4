@@ -8,6 +8,7 @@ authors:
 repository-code: "https://github.com/sntntHb/arxm-30182-kordyukov-q39-lean4"
 license: MIT
 version: "1.0.0"
+doi: "10.5281/zenodo.25473667"
 date-released: "2026-12-21"
 keywords:
   - lean4
