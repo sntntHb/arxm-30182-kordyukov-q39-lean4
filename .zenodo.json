@@ -1,0 +1,16 @@
+{
+  "title": "Resolution of Question 3.9 (`q:seq1`) of Kordyukov (`arXiv:math/0601093v2`)",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, standard axioms only) formalization: Resolution of Question 3.9 (`q:seq1`) of Kordyukov (`arXiv:math/0601093v2`)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+title: "Resolution of Question 3.9 (`q:seq1`) of Kordyukov (`arXiv:math/0601093v2`)"
+message: "If you use this Lean 4 formalization, please cite it as below."
+type: software
+authors:
+  - alias: sntntHb
+    name: sntntHb
+repository-code: "https://github.com/sntntHb/arxm-30182-kordyukov-q39-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-21"
+keywords:
+  - lean4
+  - formal-verification
+  - mathematics
